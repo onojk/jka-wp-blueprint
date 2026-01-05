@@ -1,0 +1,27 @@
+# secrets/config
+wp-config.php
+wp-config-*.php
+.env
+.env.*
+
+# db/backups
+*.sql
+*.zip
+*.tar
+*.tar.gz
+*.gz
+
+# logs/caches
+*.log
+debug.log
+cache/
+
+# deps
+node_modules/
+vendor/
+
+# editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
